@@ -8,6 +8,8 @@ Greenlit is the trust layer for vibe coders and non-technical founders shipping 
 
 ---
 
+**On this page** · [Features](#features) · [Tech Stack](#tech-stack) · [Project Structure](#project-structure) · [Setup & Installation](#setup--installation) · [Environment Variables](#environment-variables)
+
 ## Features
 
 - **Plain-English audit** — Toggle between Simple mode (10-year-old-friendly, consequence-driven) and Technical mode.
